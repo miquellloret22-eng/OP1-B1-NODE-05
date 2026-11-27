@@ -1,0 +1,606 @@
+{
+  "info": {
+    "_postman_id": "9b36bede-bbdd-4162-a3c3-8e68e730958d",
+    "name": "NodeJS tasca 5",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58522805",
+    "_collection_link": "https://go.postman.co/collection/58522805-9b36bede-bbdd-4162-a3c3-8e68e730958d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Dissenyar una pàgina web\",\r\n  \"description\": \"Crear una pàgina web responsiva amb HTML, CSS i JavaScript\",\r\n  \"cost\": 500,\r\n  \"hours_estimated\": 20,\r\n  \"image\": \"https://example.com/images/task1.jpg\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/task/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "task",
+            ""
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Dissenyar una pàgina web\",\r\n  \"description\": \"Crear una pàgina web responsiva amb HTML, CSS i JavaScript\",\r\n  \"cost\": 500,\r\n  \"hours_estimated\": 20,\r\n  \"image\": \"https://example.com/images/task1.jpg\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/task/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "task",
+                ""
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "327"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"147-OtkLdkSW/K7V80X5gVtmFf4kC8Q\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 27 Nov 2026 10:10:22 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"title\": \"Dissenyar una pàgina web\",\n  \"description\": \"Crear una pàgina web responsiva amb HTML, CSS i JavaScript\",\n  \"cost\": 500,\n  \"hours_estimated\": 20,\n  \"hours_real\": null,\n  \"image\": \"https://example.com/images/task1.jpg\",\n  \"completed\": false,\n  \"finished_at\": null,\n  \"_id\": \"6b09570ee3807280da15afe4\",\n  \"createdAt\": \"2026-11-27T10:10:22.698Z\",\n  \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"description\": \"Crear una pàgina web responsiva amb HTML, CSS i JavaScript\",\r\n  \"hours_estimated\": 20,\r\n  \"image\": \"https://example.com/images/task1.jpg\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/task",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "task"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"description\": \"Crear una pàgina web responsiva amb HTML, CSS i JavaScript\",\r\n  \"hours_estimated\": 20,\r\n  \"image\": \"https://example.com/images/task1.jpg\"\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/task",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "task"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "160"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"a0-XpzvrDYoPDC5JX59i1Tb+7ITyYY\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 27 Nov 2026 10:10:53 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"error\": \"No s'ha pogut guardar el producte\",\n  \"details\": \"Task validation failed: cost: El cost estimat es obligatori, title: El titol de la tasca es obligatori\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/task",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "task"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/task",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "task"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "329"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"149-/i6O0WJ/AJoPnicj9iMprgJyxSU\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 27 Nov 2026 10:11:13 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n  {\n    \"_id\": \"6b09570ee3807280da15afe4\",\n    \"title\": \"Dissenyar una pàgina web\",\n    \"description\": \"Crear una pàgina web responsiva amb HTML, CSS i JavaScript\",\n    \"cost\": 500,\n    \"hours_estimated\": 20,\n    \"hours_real\": null,\n    \"image\": \"https://example.com/images/task1.jpg\",\n    \"completed\": false,\n    \"finished_at\": null,\n    \"createdAt\": \"2026-11-27T10:10:22.698Z\",\n    \"__v\": 0\n  }\n]"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/task/6b09570ee3807280da15afe4",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "task",
+            "6b09570ee3807280da15afe4"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/task/6b09570ee3807280da15afe4",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "task",
+                "6b09570ee3807280da15afe4"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "327"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"147-6WhWYE9Kuw2kRVCNAMJIgX+/F2o\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 27 Nov 2026 10:11:47 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"_id\": \"6b09570ee3807280da15afe4\",\n  \"title\": \"Dissenyar una pàgina web\",\n  \"description\": \"Crear una pàgina web responsiva amb HTML, CSS i JavaScript\",\n  \"cost\": 500,\n  \"hours_estimated\": 20,\n  \"hours_real\": null,\n  \"image\": \"https://example.com/images/task1.jpg\",\n  \"completed\": false,\n  \"finished_at\": null,\n  \"createdAt\": \"2026-11-27T10:10:22.698Z\",\n  \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/task/6afdec86f5ffc3522c04667b",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "task",
+            "6afdec86f5ffc3522c04667b"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/task/6afdec86f5ffc3522c04667b",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "task",
+                "6afdec86f5ffc3522c04667b"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "30"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"1e-BTmfC5TBEcjOK5oUmZvhmcNfjag\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 27 Nov 2026 10:12:21 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"message\": \"Tasca no trobada\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"completed\": true,\r\n  \"hours_real\": 15,\r\n  \"image\": \"https://example.com/images/updated_task.jpg\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/task/6b09570ee3807280da15afe4",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "task",
+            "6b09570ee3807280da15afe4"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"completed\": true,\r\n  \"hours_real\": 15,\r\n  \"image\": \"https://example.com/images/updated_task.jpg\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/task/6b09570ee3807280da15afe4",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "task",
+                "6b09570ee3807280da15afe4"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "331"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"14b-J7cv1szbrEYFgMwIHErfeiz64zM\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 27 Nov 2026 10:12:58 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"_id\": \"6b09570ee3807280da15afe4\",\n  \"title\": \"Dissenyar una pàgina web\",\n  \"description\": \"Crear una pàgina web responsiva amb HTML, CSS i JavaScript\",\n  \"cost\": 500,\n  \"hours_estimated\": 20,\n  \"hours_real\": 15,\n  \"image\": \"https://example.com/images/updated_task.jpg\",\n  \"completed\": true,\n  \"finished_at\": null,\n  \"createdAt\": \"2026-11-27T10:10:22.698Z\",\n  \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/task/6b09570ee3807280da15afe4",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "task",
+            "6b09570ee3807280da15afe4"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/task/6b09570ee3807280da15afe4",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "task",
+                "6b09570ee3807280da15afe4"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "377"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"179-Uz5YLg2r3HAwuIeYANy2ZPhOTf4\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 27 Nov 2026 10:16:10 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"message\": \"Tasca eliminada amb exit\",\n  \"task\": {\n    \"_id\": \"6b09570ee3807280da15afe4\",\n    \"title\": \"Dissenyar una pàgina web\",\n    \"description\": \"Crear una pàgina web responsiva amb HTML, CSS i JavaScript\",\n    \"cost\": 500,\n    \"hours_estimated\": 20,\n    \"hours_real\": 15,\n    \"image\": \"https://example.com/images/updated_task.jpg\",\n    \"completed\": true,\n    \"finished_at\": null,\n    \"createdAt\": \"2026-11-27T10:10:22.698Z\",\n    \"__v\": 0\n  }\n}"
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": ""
+    }
+  ]
+}
